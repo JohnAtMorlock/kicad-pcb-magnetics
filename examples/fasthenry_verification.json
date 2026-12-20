@@ -1,0 +1,862 @@
+{
+ "runs": {
+  "inductor_25mm_8L_2oz|1x1|1e+06|short=0|plating=25": {
+   "R_ohm": 1.18022,
+   "L_H": 1.4393829813782232e-05,
+   "seconds": 1.6,
+   "filaments": 2738,
+   "bars": 2672,
+   "via_bars": 66,
+   "note": "measured earlier with identical model code, entered into the cache"
+  },
+  "inductor_25mm_8L_2oz|2x2|1e+06|short=0|plating=25": {
+   "R_ohm": 2.11588,
+   "L_H": 1.4117886973853022e-05,
+   "seconds": 75.3,
+   "filaments": 10754,
+   "bars": 2672,
+   "via_bars": 66,
+   "note": "measured earlier with identical model code, entered into the cache"
+  },
+  "inductor_25mm_8L_2oz|3x2|1e+06|short=0|plating=25": {
+   "R_ohm": 2.39603,
+   "L_H": 1.4068819504896389e-05,
+   "seconds": 242.7,
+   "filaments": 16098,
+   "bars": 2672,
+   "via_bars": 66,
+   "note": "measured earlier with identical model code, entered into the cache"
+  },
+  "inductor_25mm_8L_2oz|3x3|1e+06|short=0|plating=25": {
+   "R_ohm": 2.40191,
+   "L_H": 1.4068930912954437e-05,
+   "seconds": 657.4,
+   "filaments": 24114,
+   "bars": 2672,
+   "via_bars": 66,
+   "note": "measured earlier with identical model code, entered into the cache"
+  },
+  "inductor_20mm_inner_only|1x1|1|short=0|plating=25": {
+   "R_ohm": 0.534376,
+   "L_H": 1.188064593840673e-06,
+   "seconds": 0.06,
+   "filaments": 505,
+   "bars": 501,
+   "via_bars": 4
+  },
+  "inductor_20mm_inner_only|1x1|1e+06|short=0|plating=25": {
+   "R_ohm": 0.567343,
+   "L_H": 1.1785646352875179e-06,
+   "seconds": 0.06,
+   "filaments": 505,
+   "bars": 501,
+   "via_bars": 4
+  },
+  "inductor_20mm_inner_only|3x3|1|short=0|plating=25": {
+   "R_ohm": 0.534376,
+   "L_H": 1.188854002358409e-06,
+   "seconds": 3.16,
+   "filaments": 4513,
+   "bars": 501,
+   "via_bars": 4
+  },
+  "inductor_20mm_inner_only|3x3|1e+06|short=0|plating=25": {
+   "R_ohm": 0.638112,
+   "L_H": 1.1734860010534556e-06,
+   "seconds": 3.18,
+   "filaments": 4513,
+   "bars": 501,
+   "via_bars": 4
+  },
+  "inductor_20mm_inner_only|5x3|1|short=0|plating=25": {
+   "R_ohm": 0.534376,
+   "L_H": 1.188889016445889e-06,
+   "seconds": 10.55,
+   "filaments": 7519,
+   "bars": 501,
+   "via_bars": 4
+  },
+  "inductor_20mm_inner_only|5x3|1e+06|short=0|plating=25": {
+   "R_ohm": 0.643827,
+   "L_H": 1.1728573390282426e-06,
+   "seconds": 10.63,
+   "filaments": 7519,
+   "bars": 501,
+   "via_bars": 4
+  },
+  "inductor_20mm_pareto|1x1|1|short=0|plating=25": {
+   "R_ohm": 0.78076,
+   "L_H": 4.371795300802655e-06,
+   "seconds": 0.21,
+   "filaments": 1015,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|1x1|1e+06|short=0|plating=25": {
+   "R_ohm": 0.866307,
+   "L_H": 4.328743888696297e-06,
+   "seconds": 0.21,
+   "filaments": 1015,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|3x3|1|short=0|plating=25": {
+   "R_ohm": 0.78076,
+   "L_H": 4.372416005080713e-06,
+   "seconds": 13.84,
+   "filaments": 9039,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|3x3|1e+06|short=0|plating=25": {
+   "R_ohm": 1.40838,
+   "L_H": 4.253049797761792e-06,
+   "seconds": 14.24,
+   "filaments": 9039,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|5x3|1|short=0|plating=25": {
+   "R_ohm": 0.78076,
+   "L_H": 4.372511498046568e-06,
+   "seconds": 49.74,
+   "filaments": 15057,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|5x3|1e+06|short=0|plating=25": {
+   "R_ohm": 1.43384,
+   "L_H": 4.247527121236503e-06,
+   "seconds": 51.01,
+   "filaments": 15057,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|1x1|10000|short=0|plating=25": {
+   "R_ohm": 0.78086,
+   "L_H": 4.371747554319727e-06,
+   "seconds": 0.21,
+   "filaments": 1015,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|3x3|100000|short=0|plating=25": {
+   "R_ohm": 0.799574,
+   "L_H": 4.3660816383456565e-06,
+   "seconds": 14.23,
+   "filaments": 9039,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|3x3|300000|short=0|plating=25": {
+   "R_ohm": 0.907893,
+   "L_H": 4.336706941015662e-06,
+   "seconds": 14.11,
+   "filaments": 9039,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|3x3|2e+06|short=0|plating=25": {
+   "R_ohm": 1.87752,
+   "L_H": 4.1954834548454535e-06,
+   "seconds": 15.06,
+   "filaments": 9039,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|1x1|1|short=1|plating=25": {
+   "R_ohm": 0.258205,
+   "L_H": 1.090410303858348e-06,
+   "seconds": 0.21,
+   "filaments": 1015,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|1x1|10000|short=1|plating=25": {
+   "R_ohm": 0.266529,
+   "L_H": 1.071677767056432e-06,
+   "seconds": 0.21,
+   "filaments": 1015,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|3x3|100000|short=1|plating=25": {
+   "R_ohm": 0.540718,
+   "L_H": 4.5418205265077265e-07,
+   "seconds": 16.72,
+   "filaments": 9039,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|3x3|300000|short=1|plating=25": {
+   "R_ohm": 0.660643,
+   "L_H": 1.8702562620967108e-07,
+   "seconds": 17.02,
+   "filaments": 9039,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|3x3|1e+06|short=1|plating=25": {
+   "R_ohm": 0.690385,
+   "L_H": 1.4061657532055137e-07,
+   "seconds": 16.97,
+   "filaments": 9039,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|3x3|2e+06|short=1|plating=25": {
+   "R_ohm": 0.706325,
+   "L_H": 1.3596129323511344e-07,
+   "seconds": 17.14,
+   "filaments": 9039,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_pareto|1x1|1|short=0|plating=5000": {
+   "R_ohm": 0.779978,
+   "L_H": 4.371349666961998e-06,
+   "seconds": 0.21,
+   "filaments": 1015,
+   "bars": 1003,
+   "via_bars": 12
+  },
+  "inductor_20mm_inner_only|1x1|10000|short=0|plating=25": {
+   "R_ohm": 0.534391,
+   "L_H": 1.1880598191923804e-06,
+   "seconds": 0.06,
+   "filaments": 505,
+   "bars": 501,
+   "via_bars": 4
+  },
+  "inductor_20mm_inner_only|3x3|100000|short=0|plating=25": {
+   "R_ohm": 0.536676,
+   "L_H": 1.1883574389359622e-06,
+   "seconds": 3.27,
+   "filaments": 4513,
+   "bars": 501,
+   "via_bars": 4
+  },
+  "inductor_20mm_inner_only|3x3|300000|short=0|plating=25": {
+   "R_ohm": 0.552146,
+   "L_H": 1.1852427766996537e-06,
+   "seconds": 3.08,
+   "filaments": 4513,
+   "bars": 501,
+   "via_bars": 4
+  },
+  "inductor_20mm_inner_only|3x3|2e+06|short=0|plating=25": {
+   "R_ohm": 0.74834,
+   "L_H": 1.1630406621383345e-06,
+   "seconds": 3.15,
+   "filaments": 4513,
+   "bars": 501,
+   "via_bars": 4
+  },
+  "inductor_20mm_inner_only|1x1|1|short=0|plating=5000": {
+   "R_ohm": 0.534075,
+   "L_H": 1.187790847338555e-06,
+   "seconds": 0.06,
+   "filaments": 505,
+   "bars": 501,
+   "via_bars": 4
+  },
+  "inductor_25mm_8L_2oz|1x1|1|short=0|plating=25": {
+   "R_ohm": 0.433145,
+   "L_H": 1.4985695216152372e-05,
+   "seconds": 1.49,
+   "filaments": 2738,
+   "bars": 2672,
+   "via_bars": 66
+  },
+  "inductor_25mm_8L_2oz|2x2|10000|short=0|plating=25": {
+   "R_ohm": 0.437859,
+   "L_H": 1.4975986764623767e-05,
+   "seconds": 74.92,
+   "filaments": 10754,
+   "bars": 2672,
+   "via_bars": 66
+  },
+  "inductor_25mm_8L_2oz|2x2|100000|short=0|plating=25": {
+   "R_ohm": 0.616636,
+   "L_H": 1.4676313922276037e-05,
+   "seconds": 73.24,
+   "filaments": 10754,
+   "bars": 2672,
+   "via_bars": 66
+  },
+  "inductor_25mm_8L_2oz|2x2|300000|short=0|plating=25": {
+   "R_ohm": 1.07413,
+   "L_H": 1.4447502165757589e-05,
+   "seconds": 75.15,
+   "filaments": 10754,
+   "bars": 2672,
+   "via_bars": 66
+  },
+  "inductor_25mm_8L_2oz|2x2|2e+06|short=0|plating=25": {
+   "R_ohm": 2.48823,
+   "L_H": 1.4028871613778208e-05,
+   "seconds": 76.52,
+   "filaments": 10754,
+   "bars": 2672,
+   "via_bars": 66
+  },
+  "inductor_25mm_8L_2oz|1x1|1|short=0|plating=5000": {
+   "R_ohm": 0.432726,
+   "L_H": 1.4984931272425531e-05,
+   "seconds": 1.5,
+   "filaments": 2738,
+   "bars": 2672,
+   "via_bars": 66
+  }
+ },
+ "settings": {
+  "frequencies_Hz": [
+   1.0,
+   10000.0,
+   100000.0,
+   300000.0,
+   1000000.0,
+   2000000.0
+  ],
+  "production_mesh_nwinc_x_nhinc": [
+   3,
+   3
+  ],
+  "low_frequency_mesh": [
+   1,
+   1
+  ],
+  "mesh_switch_frequency_Hz": 100000.0,
+  "mesh_policy": "20 mm boards: 1x1 below 100000 Hz, 3x3 from there. 8-layer 25 mm board (cost): 1x1 at 1 Hz, 2x2 at 10 kHz / 100 kHz / 300 kHz / 2 MHz, 3x3 at 1 MHz only; its 2x2 R_ac is low by the 2x2-vs-3x3 convergence gap at 1 MHz (see convergence)",
+  "sigma_S_per_m": 58000000.0,
+  "via_plating_um": 25.0,
+  "snap_tol_mm": 0.0001,
+  "analytic_temperature_C": 20.0,
+  "air_core": true,
+  "binary": "fasthenry"
+ },
+ "calibration": [
+  {
+   "case": "horizontal bar 10 x 1 x 0.07 mm, 1 Hz",
+   "R_fasthenry_ohm": 0.00246305,
+   "R_exact_ohm": 0.0024630541871921187,
+   "error_percent": -0.0001700000000167713
+  },
+  {
+   "case": "horizontal bar 25 x 0.45 x 0.035 mm, 1 Hz",
+   "R_fasthenry_ohm": 0.0273673,
+   "R_exact_ohm": 0.027367268746579097,
+   "error_percent": 0.00011419999998083655
+  },
+  {
+   "case": "vertical bar 1.9 mm, 0.16 mm square (via barrel), 1 Hz",
+   "R_fasthenry_ohm": 0.00127963,
+   "R_exact_ohm": 0.0012796336206896551,
+   "error_percent": -0.0002829473684240469
+  },
+  {
+   "case": "same bar with sigma=5.8e7 written into the .units mm file (WRONG)",
+   "R_fasthenry_ohm": 2.46305e-06,
+   "R_exact_ohm": 0.0024630541871921187,
+   "error_percent": -99.90000017
+  },
+  {
+   "case": "bar 10 x 1 x 0.07 mm inductance at 1 MHz vs Rosa / Grover",
+   "L_fasthenry_H": 6.919006503011203e-09,
+   "L_exact_H": 6.903976250160352e-09,
+   "error_percent": 0.21770429541239764
+  }
+ ],
+ "convergence": {
+  "inductor_20mm_inner_only": [
+   {
+    "mesh": "1x1",
+    "f_Hz": 1.0,
+    "R_ohm": 0.534376,
+    "L_uH": 1.188064593840673,
+    "seconds": 0.06,
+    "filaments": 505
+   },
+   {
+    "mesh": "1x1",
+    "f_Hz": 1000000.0,
+    "R_ohm": 0.567343,
+    "L_uH": 1.1785646352875179,
+    "seconds": 0.06,
+    "filaments": 505
+   },
+   {
+    "mesh": "3x3",
+    "f_Hz": 1.0,
+    "R_ohm": 0.534376,
+    "L_uH": 1.188854002358409,
+    "seconds": 3.16,
+    "filaments": 4513
+   },
+   {
+    "mesh": "3x3",
+    "f_Hz": 1000000.0,
+    "R_ohm": 0.638112,
+    "L_uH": 1.1734860010534556,
+    "seconds": 3.18,
+    "filaments": 4513
+   },
+   {
+    "mesh": "5x3",
+    "f_Hz": 1.0,
+    "R_ohm": 0.534376,
+    "L_uH": 1.1888890164458892,
+    "seconds": 10.55,
+    "filaments": 7519
+   },
+   {
+    "mesh": "5x3",
+    "f_Hz": 1000000.0,
+    "R_ohm": 0.643827,
+    "L_uH": 1.1728573390282426,
+    "seconds": 10.63,
+    "filaments": 7519
+   }
+  ],
+  "inductor_20mm_pareto": [
+   {
+    "mesh": "1x1",
+    "f_Hz": 1.0,
+    "R_ohm": 0.78076,
+    "L_uH": 4.371795300802655,
+    "seconds": 0.21,
+    "filaments": 1015
+   },
+   {
+    "mesh": "1x1",
+    "f_Hz": 1000000.0,
+    "R_ohm": 0.866307,
+    "L_uH": 4.328743888696297,
+    "seconds": 0.21,
+    "filaments": 1015
+   },
+   {
+    "mesh": "3x3",
+    "f_Hz": 1.0,
+    "R_ohm": 0.78076,
+    "L_uH": 4.372416005080713,
+    "seconds": 13.84,
+    "filaments": 9039
+   },
+   {
+    "mesh": "3x3",
+    "f_Hz": 1000000.0,
+    "R_ohm": 1.40838,
+    "L_uH": 4.253049797761792,
+    "seconds": 14.24,
+    "filaments": 9039
+   },
+   {
+    "mesh": "5x3",
+    "f_Hz": 1.0,
+    "R_ohm": 0.78076,
+    "L_uH": 4.372511498046568,
+    "seconds": 49.74,
+    "filaments": 15057
+   },
+   {
+    "mesh": "5x3",
+    "f_Hz": 1000000.0,
+    "R_ohm": 1.43384,
+    "L_uH": 4.2475271212365024,
+    "seconds": 51.01,
+    "filaments": 15057
+   }
+  ],
+  "inductor_25mm_8L_2oz": [
+   {
+    "mesh": "1x1",
+    "f_Hz": 1000000.0,
+    "R_ohm": 1.18022,
+    "L_uH": 14.393829813782233,
+    "seconds": 1.6,
+    "filaments": 2738
+   },
+   {
+    "mesh": "2x2",
+    "f_Hz": 1000000.0,
+    "R_ohm": 2.11588,
+    "L_uH": 14.117886973853022,
+    "seconds": 75.3,
+    "filaments": 10754
+   },
+   {
+    "mesh": "3x2",
+    "f_Hz": 1000000.0,
+    "R_ohm": 2.39603,
+    "L_uH": 14.068819504896389,
+    "seconds": 242.7,
+    "filaments": 16098
+   },
+   {
+    "mesh": "3x3",
+    "f_Hz": 1000000.0,
+    "R_ohm": 2.40191,
+    "L_uH": 14.068930912954437,
+    "seconds": 657.4,
+    "filaments": 24114
+   }
+  ]
+ },
+ "boards": {
+  "inductor_20mm_pareto": {
+   "description": "20 mm circular, 4 layers, 1 oz outer / 0.5 oz inner",
+   "n_segments": 1003,
+   "n_vias_and_pads": 20,
+   "analytic": {
+    "L_air_uH": 4.459205544275404,
+    "R_ohm": {
+     "1.0": 0.7850816530741971,
+     "10000.0": 0.7850848910876156,
+     "100000.0": 0.7854054478006929,
+     "300000.0": 0.7879953291720987,
+     "1000000.0": 0.8173957478876324,
+     "2000000.0": 0.9135525687517834
+    },
+    "R_dc_ohm": 0.7850816530741648,
+    "R_via_ohm": 0.0008260873757149096,
+    "design": {
+     "mode": "top",
+     "N": 5,
+     "w": 0.7,
+     "s": 0.14,
+     "rho_h": 0.4,
+     "n_via": 4,
+     "n_s": 4,
+     "p": 1,
+     "placement": "top",
+     "layers": [
+      "F.Cu",
+      "In1.Cu",
+      "In2.Cu",
+      "B.Cu"
+     ],
+     "k": 1,
+     "shape": "circular"
+    },
+    "plan_reconstructed_with_current_generator": false
+   },
+   "model_warnings": [
+    "copper on F.Cu overlaps the via pad at (0.400, 0.534) without its centre on it",
+    "copper on In1.Cu overlaps the via pad at (0.400, 0.534) without its centre on it",
+    "copper on In2.Cu overlaps the via pad at (-0.400, 0.534) without its centre on it",
+    "copper on B.Cu overlaps the via pad at (-0.400, 0.534) without its centre on it"
+   ],
+   "components": 1,
+   "fasthenry_intent": {
+    "1.0": {
+     "R_ohm": 0.78076,
+     "L_uH": 4.371795300802655,
+     "mesh": "1x1",
+     "seconds": 0.21,
+     "filaments": 1015
+    },
+    "10000.0": {
+     "R_ohm": 0.78086,
+     "L_uH": 4.371747554319727,
+     "mesh": "1x1",
+     "seconds": 0.21,
+     "filaments": 1015
+    },
+    "100000.0": {
+     "R_ohm": 0.799574,
+     "L_uH": 4.366081638345657,
+     "mesh": "3x3",
+     "seconds": 14.23,
+     "filaments": 9039
+    },
+    "300000.0": {
+     "R_ohm": 0.907893,
+     "L_uH": 4.336706941015661,
+     "mesh": "3x3",
+     "seconds": 14.11,
+     "filaments": 9039
+    },
+    "1000000.0": {
+     "R_ohm": 1.40838,
+     "L_uH": 4.253049797761792,
+     "mesh": "3x3",
+     "seconds": 14.24,
+     "filaments": 9039
+    },
+    "2000000.0": {
+     "R_ohm": 1.87752,
+     "L_uH": 4.195483454845453,
+     "mesh": "3x3",
+     "seconds": 15.06,
+     "filaments": 9039
+    }
+   },
+   "fasthenry_as_built_shorts": {
+    "1.0": {
+     "R_ohm": 0.258205,
+     "L_uH": 1.090410303858348,
+     "mesh": "1x1",
+     "seconds": 0.21,
+     "filaments": 1015
+    },
+    "10000.0": {
+     "R_ohm": 0.266529,
+     "L_uH": 1.0716777670564321,
+     "mesh": "1x1",
+     "seconds": 0.21,
+     "filaments": 1015
+    },
+    "100000.0": {
+     "R_ohm": 0.540718,
+     "L_uH": 0.45418205265077266,
+     "mesh": "3x3",
+     "seconds": 16.72,
+     "filaments": 9039
+    },
+    "300000.0": {
+     "R_ohm": 0.660643,
+     "L_uH": 0.1870256262096711,
+     "mesh": "3x3",
+     "seconds": 17.02,
+     "filaments": 9039
+    },
+    "1000000.0": {
+     "R_ohm": 0.690385,
+     "L_uH": 0.14061657532055138,
+     "mesh": "3x3",
+     "seconds": 16.97,
+     "filaments": 9039
+    },
+    "2000000.0": {
+     "R_ohm": 0.706325,
+     "L_uH": 0.13596129323511344,
+     "mesh": "3x3",
+     "seconds": 17.14,
+     "filaments": 9039
+    }
+   },
+   "fasthenry_dc_ideal_vias_ohm": 0.779978,
+   "derived": {
+    "via_R_fasthenry_ohm": 0.0007820000000000604,
+    "via_R_analytic_ohm": 0.0008260873757149096,
+    "track_R_fasthenry_ohm": 0.779978,
+    "track_R_analytic_ohm": 0.7842555656984499,
+    "track_R_diff_percent": -0.5454300722291199,
+    "L_DC_diff_percent": -1.9602201020978618,
+    "L_1MHz_diff_percent": -4.623149672440402,
+    "R_DC_diff_percent": -0.5504717957988645,
+    "R_1MHz_diff_percent": 72.30087184079778,
+    "R_ac_over_dc_1MHz_fasthenry": 1.8038577795993647,
+    "R_ac_over_dc_1MHz_analytic": 1.0411601706484088
+   }
+  },
+  "inductor_20mm_inner_only": {
+   "description": "20 mm circular, inner layers only",
+   "n_segments": 501,
+   "n_vias_and_pads": 12,
+   "analytic": {
+    "L_air_uH": 1.1937324998985785,
+    "R_ohm": {
+     "1.0": 0.5382449732295429,
+     "10000.0": 0.5382450408078072,
+     "100000.0": 0.5382517310479988,
+     "300000.0": 0.5383057930169828,
+     "1000000.0": 0.5389206755170548,
+     "2000000.0": 0.5409468185077781
+    },
+    "R_dc_ohm": 0.5382449732295422,
+    "R_via_ohm": 0.0002753624585716365,
+    "design": {
+     "mode": "both",
+     "N": 5,
+     "w": 0.7,
+     "s": 0.2,
+     "rho_h": 0.4,
+     "n_via": 4,
+     "n_s": 2,
+     "p": 1,
+     "placement": "top",
+     "layers": [
+      "In1.Cu",
+      "In2.Cu"
+     ],
+     "k": 1,
+     "shape": "circular"
+    },
+    "plan_reconstructed_with_current_generator": false
+   },
+   "model_warnings": [],
+   "components": 1,
+   "fasthenry_intent": {
+    "1.0": {
+     "R_ohm": 0.534376,
+     "L_uH": 1.188064593840673,
+     "mesh": "1x1",
+     "seconds": 0.06,
+     "filaments": 505
+    },
+    "10000.0": {
+     "R_ohm": 0.534391,
+     "L_uH": 1.1880598191923804,
+     "mesh": "1x1",
+     "seconds": 0.06,
+     "filaments": 505
+    },
+    "100000.0": {
+     "R_ohm": 0.536676,
+     "L_uH": 1.1883574389359621,
+     "mesh": "3x3",
+     "seconds": 3.27,
+     "filaments": 4513
+    },
+    "300000.0": {
+     "R_ohm": 0.552146,
+     "L_uH": 1.1852427766996536,
+     "mesh": "3x3",
+     "seconds": 3.08,
+     "filaments": 4513
+    },
+    "1000000.0": {
+     "R_ohm": 0.638112,
+     "L_uH": 1.1734860010534556,
+     "mesh": "3x3",
+     "seconds": 3.18,
+     "filaments": 4513
+    },
+    "2000000.0": {
+     "R_ohm": 0.74834,
+     "L_uH": 1.1630406621383345,
+     "mesh": "3x3",
+     "seconds": 3.15,
+     "filaments": 4513
+    }
+   },
+   "fasthenry_dc_ideal_vias_ohm": 0.534075,
+   "derived": {
+    "via_R_fasthenry_ohm": 0.0003009999999999957,
+    "via_R_analytic_ohm": 0.0002753624585716365,
+    "track_R_fasthenry_ohm": 0.534075,
+    "track_R_analytic_ohm": 0.5379696107709706,
+    "track_R_diff_percent": -0.7239462402698228,
+    "L_DC_diff_percent": -0.4748053737656479,
+    "L_1MHz_diff_percent": -1.69606665202155,
+    "R_DC_diff_percent": -0.7188127009023256,
+    "R_1MHz_diff_percent": 18.40555187231932,
+    "R_ac_over_dc_1MHz_fasthenry": 1.1941254846774556,
+    "R_ac_over_dc_1MHz_analytic": 1.001255380581556
+   }
+  },
+  "inductor_25mm_8L_2oz": {
+   "description": "25 mm square, 8 layers of 2 oz",
+   "n_segments": 2640,
+   "n_vias_and_pads": 30,
+   "analytic": {
+    "L_air_uH": 13.889969363065772,
+    "R_ohm": {
+     "1.0": 0.43614292536209304,
+     "10000.0": 0.43628285394205674,
+     "100000.0": 0.4501332443981864,
+     "300000.0": 0.5618714433771167,
+     "1000000.0": 1.810247653528633,
+     "2000000.0": 5.651293724975716
+    },
+    "R_dc_ohm": 0.43614292536069366,
+    "R_via_ohm": 0.0006416343773437692,
+    "design": {
+     "mode": "top",
+     "N": 6,
+     "w": 0.45,
+     "s": 0.3,
+     "rho_h": 0.4,
+     "n_via": 6,
+     "n_s": 4,
+     "p": 2,
+     "placement": "top",
+     "layers": [
+      "F.Cu",
+      "In1.Cu",
+      "In2.Cu",
+      "In3.Cu",
+      "In4.Cu",
+      "In5.Cu",
+      "In6.Cu",
+      "B.Cu"
+     ],
+     "k": 1,
+     "shape": "rectangular"
+    },
+    "plan_reconstructed_with_current_generator": true
+   },
+   "model_warnings": [],
+   "components": 1,
+   "fasthenry_intent": {
+    "1.0": {
+     "R_ohm": 0.433145,
+     "L_uH": 14.985695216152372,
+     "mesh": "1x1",
+     "seconds": 1.49,
+     "filaments": 2738
+    },
+    "10000.0": {
+     "R_ohm": 0.437859,
+     "L_uH": 14.975986764623768,
+     "mesh": "2x2",
+     "seconds": 74.92,
+     "filaments": 10754
+    },
+    "100000.0": {
+     "R_ohm": 0.616636,
+     "L_uH": 14.676313922276037,
+     "mesh": "2x2",
+     "seconds": 73.24,
+     "filaments": 10754
+    },
+    "300000.0": {
+     "R_ohm": 1.07413,
+     "L_uH": 14.447502165757589,
+     "mesh": "2x2",
+     "seconds": 75.15,
+     "filaments": 10754
+    },
+    "1000000.0": {
+     "R_ohm": 2.40191,
+     "L_uH": 14.068930912954437,
+     "mesh": "3x3",
+     "seconds": 657.4,
+     "filaments": 24114
+    },
+    "2000000.0": {
+     "R_ohm": 2.48823,
+     "L_uH": 14.028871613778207,
+     "mesh": "2x2",
+     "seconds": 76.52,
+     "filaments": 10754
+    }
+   },
+   "fasthenry_dc_ideal_vias_ohm": 0.432726,
+   "derived": {
+    "via_R_fasthenry_ohm": 0.0004190000000000027,
+    "via_R_analytic_ohm": 0.0006416343773437692,
+    "track_R_fasthenry_ohm": 0.432726,
+    "track_R_analytic_ohm": 0.4355012909833499,
+    "track_R_diff_percent": -0.6372635491121867,
+    "L_DC_diff_percent": 7.888612454396036,
+    "L_1MHz_diff_percent": 1.2884229274438466,
+    "R_DC_diff_percent": -0.6873722319843537,
+    "R_1MHz_diff_percent": 32.68405542844189,
+    "R_ac_over_dc_1MHz_fasthenry": 5.545279294462594,
+    "R_ac_over_dc_1MHz_analytic": 4.150583554763713
+   }
+  }
+ },
+ "notes": [
+  "FastHenry models air only (mu_r = 1): the ferrite-sheet boost is not in any number here; compare with L_air only.",
+  "Analytical side evaluated at 20 C (same copper as sigma = 5.8e7 S/m); the numbers stored in the boards' metadata are at 45 C and with the sheet.",
+  "Mesh is nwinc x nhinc filaments per bar; R_ac is only trustworthy where the convergence table has flattened (3x3 on the 20 mm boards: within 1-2 % of 5x3; 8-layer board: 3x2 and 3x3 agree to 0.25 %).",
+  "8-layer board, cost-limited: 2x2 meshes at 10 kHz, 100 kHz, 300 kHz and 2 MHz. 2x2 under-estimates R_ac by 12 % at 1 MHz (2.116 vs 2.402 ohm), so its 300 kHz and 2 MHz R values are low (hollow markers in the plot); L is converged to 0.35 % even at 2x2.",
+  "Shipped 20 mm Pareto board: copper overlaps four via pads without being connected to their centres (stub ends at the coil start vs the neighbouring inner via cluster; same net, so KiCad DRC accepts it). The board was written before the stub clearance check in plan_coil() was tightened; 'intent' = designed connectivity, 'as_built_shorts' = pads treated as ideal contacts.",
+  "The 20 mm boards no longer pass plan_coil(); their analytical numbers are evaluated with the stub clearance test disabled (same geometry as the board).",
+  "Terminals are ideal pads on the top-most copper layer of L_IN / L_OUT (all vias of the cluster shorted); the analytical model also leaves terminal clusters out."
+ ]
+}

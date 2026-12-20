@@ -1,0 +1,17 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.2,
+        "min_copper_edge_clearance": 0.3,
+        "min_track_width": 0.1,
+        "min_through_hole_diameter": 0.3,
+        "min_via_diameter": 0.5
+      }
+    }
+  },
+  "meta": {
+    "filename": "inductor_0.kicad_pro",
+    "version": 3
+  }
+}

@@ -1,0 +1,112 @@
+{
+ "PLANAR_IND_L1_20mm_top_sheet": {
+  "kind": "planar_inductor",
+  "design": {
+   "mode": "top",
+   "N": 5,
+   "w": 0.7,
+   "s": 0.14,
+   "rho_h": 0.4,
+   "n_via": 4,
+   "n_s": 4,
+   "p": 1,
+   "placement": "top",
+   "layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+   ],
+   "k": 1,
+   "shape": "circular"
+  },
+  "results": {
+   "L_uH": 7.094988117782063,
+   "L_air_uH": 4.459205544275404,
+   "boost": 1.591087929752509,
+   "R_dc_mohm": 862.2159254887016,
+   "R_ac_mohm": 891.6494436538225,
+   "I_dc_A": 0.41820337652503203,
+   "I_ac_A": 0.41124296678355343,
+   "lim_dc": "thermal",
+   "lim_ac": "thermal",
+   "I_sat_A": 6.052447887516414,
+   "I_trace_A": 0.757798227788692,
+   "I_via_A": 5.161435600615585
+  },
+  "f_sw_Hz": 1000000.0,
+  "area": {
+   "shape": "circular",
+   "D": 20.0,
+   "W": 20.0,
+   "H": 20.0,
+   "area_mm2": 314.1592653589793
+  },
+  "sheet": {
+   "mu_r": 150.0,
+   "t_mm": 0.2,
+   "B_sat": 0.35,
+   "adhesive_mm": 0.05,
+   "model": "Fourier-domain slab images (Hurley-Duffy type), laterally infinite sheet",
+   "approximations": [
+    "rectangular turns -> equivalent round (equal area)",
+    "constant mu_r up to B_sat",
+    "sheet loss not modelled",
+    "equal current sharing between parallel layers"
+   ]
+  },
+  "dfm": {
+   "min_w": 0.127,
+   "min_s": 0.127,
+   "via_drill": 0.3,
+   "via_dia": 0.6,
+   "via_clr": 0.2,
+   "min_annular": 0.13,
+   "plating_um": 25.0,
+   "dT": 20.0,
+   "source": "JLCPCB standard defaults (nominal)"
+  },
+  "stackup": {
+   "names": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+   ],
+   "cu_mm": [
+    0.035,
+    0.0175,
+    0.0175,
+    0.035
+   ],
+   "gap_mm": [
+    0.2104,
+    1.065,
+    0.2104
+   ],
+   "mask_top_mm": 0.02,
+   "mask_bot_mm": 0.02,
+   "er": 4.5,
+   "source": "JLCPCB 4-layer 1.6 mm default (nominal)"
+  },
+  "approximations": [
+   "rectangular turns -> equivalent round filaments of equal area (corrected by a Mohan octagon/circle shape factor)",
+   "constant-mu_r laterally infinite ferrite sheet, B_sat check is linear and conservative; sheet loss not modelled",
+   "parallel layers share current equally; terminal via cluster resistance not included",
+   "thermal limit uses the coil area as heat-spreading area on both faces (h = 12 W/m2K)",
+   "k-coil split: coils far enough apart that their mutual coupling is neglected"
+  ],
+  "geometry": {
+   "bx": 0.0,
+   "by": 0.0,
+   "d0": 3.626381257616298,
+   "pitch": 0.84,
+   "n_inner_clusters": 2,
+   "n_outer_clusters": 3,
+   "inner_rotations_deg": [
+    0,
+    90
+   ]
+  }
+ }
+}

@@ -1,0 +1,245 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-20T02:06:05",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "gui_inductor_1.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -7.2
+                    },
+                    "uuid": "1f33479c-4260-474c-8ba2-e001220c6527"
+                },
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -7.2
+                    },
+                    "uuid": "4f0f490d-55be-446e-b7dc-a094224ba121"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -7.2
+                    },
+                    "uuid": "1f33479c-4260-474c-8ba2-e001220c6527"
+                },
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -7.2
+                    },
+                    "uuid": "b428137f-1379-48ef-b596-3e72bbaf3b56"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -7.2
+                    },
+                    "uuid": "1f33479c-4260-474c-8ba2-e001220c6527"
+                },
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -7.2
+                    },
+                    "uuid": "f9d20096-a4d6-49be-9f52-c8735a27ba47"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -11.4
+                    },
+                    "uuid": "2648670b-f3a0-4c85-8101-ec2395a47090"
+                },
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -11.4
+                    },
+                    "uuid": "3c565ba4-4bf1-4cdb-ad80-cd6f69ebf41a"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -11.4
+                    },
+                    "uuid": "2648670b-f3a0-4c85-8101-ec2395a47090"
+                },
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -11.4
+                    },
+                    "uuid": "42e305de-8db8-4d78-82e3-22e0d9ac0737"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -11.4
+                    },
+                    "uuid": "3c565ba4-4bf1-4cdb-ad80-cd6f69ebf41a"
+                },
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -11.4
+                    },
+                    "uuid": "42e305de-8db8-4d78-82e3-22e0d9ac0737"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -7.2
+                    },
+                    "uuid": "4f0f490d-55be-446e-b7dc-a094224ba121"
+                },
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -7.2
+                    },
+                    "uuid": "b428137f-1379-48ef-b596-3e72bbaf3b56"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -7.2
+                    },
+                    "uuid": "4f0f490d-55be-446e-b7dc-a094224ba121"
+                },
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -7.2
+                    },
+                    "uuid": "f9d20096-a4d6-49be-9f52-c8735a27ba47"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -7.2
+                    },
+                    "uuid": "b428137f-1379-48ef-b596-3e72bbaf3b56"
+                },
+                {
+                    "description": "Via [COIL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -7.2
+                    },
+                    "uuid": "f9d20096-a4d6-49be-9f52-c8735a27ba47"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        }
+    ]
+}

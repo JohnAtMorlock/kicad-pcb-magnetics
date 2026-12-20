@@ -1,0 +1,15 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v1",
+  "name": "Planar Inductor Designer",
+  "description": "Quickly design and place planar PCB inductors in the KiCad PCB editor.",
+  "description_full": "Goal-first planar inductor tool: rectangular and circular PCB spirals (air-core or ferrite sheet) and gapped planar-core inductors (E / ER / PQ). Enter a target inductance and maximum DCR to solve the smallest footprint, or a footprint and maximum DCR to solve the best inductance. Uses only KiCad's bundled Python, wx and pcbnew.",
+  "identifier": "planar-magnetics-designer",
+  "type": "plugin",
+  "author": { "name": "JohnAtMorlock", "contact": { "github": "https://github.com/JohnAtMorlock" } },
+  "license": "MIT",
+  "resources": {
+    "homepage": "https://github.com/JohnAtMorlock/kicad-pcb-magnetics",
+    "repository": "https://github.com/JohnAtMorlock/kicad-pcb-magnetics.git"
+  },
+  "versions": [ { "version": "0.3.0", "status": "testing", "kicad_version": "10.0" } ]
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+pcm_stage/
+dist_pcm/
+.DS_Store
+*.egg-info/
+*.kicad_prl
+*-backups/
+*.lck
+*.log

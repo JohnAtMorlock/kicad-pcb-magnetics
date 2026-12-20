@@ -1,0 +1,138 @@
+** Drc report for gui_transformer_export.kicad_pcb **
+** Created on 2026-12-20T02:37:15 **
+** Report includes: Errors, Warnings **
+
+** Found 30 DRC violations **
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(-4.0810 mm, 9.4810 mm): Track [PRI] on F.Cu, length 21.3240 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4760 mm)
+    Rule: board setup constraints edge; error
+    @(8.0000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(6.4430 mm, -11.8430 mm): Track [PRI] on F.Cu, length 23.6860 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(4.0810 mm, 9.4810 mm): Track [PRI] on F.Cu, length 8.1620 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(4.0810 mm, -9.4810 mm): Track [PRI] on F.Cu, length 18.9620 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(0.0000 mm, -9.4810 mm): Track [PRI] on F.Cu, length 4.0810 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4760 mm)
+    Rule: board setup constraints edge; error
+    @(-11.1000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(-6.4430 mm, 11.8430 mm): Track [PRI] on F.Cu, length 26.0480 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(4.0810 mm, 9.4810 mm): Track [PRI] on B.Cu, length 21.3240 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(-4.0810 mm, 9.4810 mm): Track [PRI] on B.Cu, length 8.1620 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(-4.0810 mm, -9.4810 mm): Track [PRI] on B.Cu, length 18.9620 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(0.0000 mm, -9.4810 mm): Track [PRI] on B.Cu, length 4.0810 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4760 mm)
+    Rule: board setup constraints edge; error
+    @(8.0000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(6.4430 mm, 11.8430 mm): Track [PRI] on B.Cu, length 26.0480 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4760 mm)
+    Rule: board setup constraints edge; error
+    @(-11.1000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(-6.4430 mm, -11.8430 mm): Track [PRI] on B.Cu, length 23.6860 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(5.3500 mm, -10.7500 mm): Track [SEC] on In1.Cu, length 21.5000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(5.3500 mm, 10.7500 mm): Track [SEC] on In1.Cu, length 10.7000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-11.1000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(-5.3500 mm, 10.7500 mm): Track [SEC] on In1.Cu, length 21.5000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(5.3500 mm, -10.7500 mm): Track [SEC] on In2.Cu, length 21.5000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-11.1000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(-5.3500 mm, 10.7500 mm): Track [SEC] on In2.Cu, length 21.5000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(5.3500 mm, 10.7500 mm): Track [SEC] on In2.Cu, length 10.7000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-11.1000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(-5.3500 mm, 10.7500 mm): Track [SEC] on In3.Cu, length 21.5000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(5.3500 mm, 10.7500 mm): Track [SEC] on In3.Cu, length 10.7000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(5.3500 mm, -10.7500 mm): Track [SEC] on In3.Cu, length 21.5000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-11.1000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(-5.3500 mm, 10.7500 mm): Track [SEC] on In4.Cu, length 21.5000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(5.3500 mm, -10.7500 mm): Track [SEC] on In4.Cu, length 21.5000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(5.3500 mm, 10.7500 mm): Track [SEC] on In4.Cu, length 10.7000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(5.3500 mm, -10.7500 mm): Track [SEC] on In5.Cu, length 21.5000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-11.1000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(-5.3500 mm, 10.7500 mm): Track [SEC] on In5.Cu, length 21.5000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(5.3500 mm, 10.7500 mm): Track [SEC] on In5.Cu, length 10.7000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(5.3500 mm, 10.7500 mm): Track [SEC] on In6.Cu, length 10.7000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-11.1000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(-5.3500 mm, 10.7500 mm): Track [SEC] on In6.Cu, length 21.5000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)
+    Rule: board setup constraints edge; error
+    @(-2.7000 mm, -8.1000 mm): Rectangle on Edge.Cuts
+    @(5.3500 mm, -10.7500 mm): Track [SEC] on In6.Cu, length 21.5000 mm
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

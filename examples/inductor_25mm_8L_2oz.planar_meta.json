@@ -1,0 +1,128 @@
+{
+ "PLANAR_IND_L1_25mm_8L_2oz": {
+  "kind": "planar_inductor",
+  "design": {
+   "mode": "top",
+   "N": 6,
+   "w": 0.45,
+   "s": 0.3,
+   "rho_h": 0.4,
+   "n_via": 6,
+   "n_s": 4,
+   "p": 2,
+   "placement": "top",
+   "layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "In3.Cu",
+    "In4.Cu",
+    "In5.Cu",
+    "In6.Cu",
+    "B.Cu"
+   ],
+   "k": 1,
+   "shape": "rectangular"
+  },
+  "results": {
+   "L_uH": 21.33332225295753,
+   "L_air_uH": 13.889969363065772,
+   "boost": 1.5358797197698697,
+   "R_dc_mohm": 478.99396777738195,
+   "R_ac_mohm": 1734.0303117526696,
+   "I_dc_A": 0.7913991970273077,
+   "I_ac_A": 0.4159415299189376,
+   "lim_dc": "thermal",
+   "lim_ac": "thermal",
+   "I_sat_A": 4.159545143767689,
+   "I_trace_A": 3.0057999171139884,
+   "I_via_A": 7.742153400923379
+  },
+  "f_sw_Hz": 1000000.0,
+  "area": {
+   "shape": "rectangular",
+   "D": 20.0,
+   "W": 25.0,
+   "H": 25.0,
+   "area_mm2": 625.0
+  },
+  "sheet": {
+   "mu_r": 150.0,
+   "t_mm": 0.2,
+   "B_sat": 0.35,
+   "adhesive_mm": 0.05,
+   "model": "Fourier-domain slab images (Hurley-Duffy type), laterally infinite sheet",
+   "approximations": [
+    "rectangular turns -> equivalent round (equal area)",
+    "constant mu_r up to B_sat",
+    "sheet loss not modelled",
+    "equal current sharing between parallel layers"
+   ]
+  },
+  "dfm": {
+   "min_w": 0.2,
+   "min_s": 0.2,
+   "via_drill": 0.3,
+   "via_dia": 0.6,
+   "via_clr": 0.25,
+   "min_annular": 0.15,
+   "plating_um": 25.0,
+   "dT": 20.0,
+   "source": "2 oz DFM defaults (nominal): min trace/space 0.20 mm"
+  },
+  "stackup": {
+   "names": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "In3.Cu",
+    "In4.Cu",
+    "In5.Cu",
+    "In6.Cu",
+    "B.Cu"
+   ],
+   "cu_mm": [
+    0.07,
+    0.07,
+    0.07,
+    0.07,
+    0.07,
+    0.07,
+    0.07,
+    0.07
+   ],
+   "gap_mm": [
+    0.13,
+    0.26,
+    0.13,
+    0.26,
+    0.13,
+    0.26,
+    0.13
+   ],
+   "mask_top_mm": 0.02,
+   "mask_bot_mm": 0.02,
+   "er": 4.5,
+   "source": "8-layer 2 oz default (nominal)"
+  },
+  "approximations": [
+   "rectangular turns -> equivalent round filaments of equal area (corrected by a Mohan octagon/circle shape factor)",
+   "constant-mu_r laterally infinite ferrite sheet, B_sat check is linear and conservative; sheet loss not modelled",
+   "parallel layers share current equally; terminal via cluster resistance not included",
+   "thermal limit uses the coil area as heat-spreading area on both faces (h = 12 W/m2K)",
+   "k-coil split: coils far enough apart that their mutual coupling is neglected"
+  ],
+  "geometry": {
+   "bx": 3.115,
+   "by": 2.2650000000000006,
+   "d0": 4.66,
+   "pitch": 0.75,
+   "n_inner_clusters": 2,
+   "n_outer_clusters": 3,
+   "inner_rotations_deg": [
+    0,
+    90
+   ]
+  }
+ }
+}
