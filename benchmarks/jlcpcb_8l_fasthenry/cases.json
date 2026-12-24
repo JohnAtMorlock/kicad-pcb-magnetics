@@ -1,0 +1,146 @@
+[
+ {
+  "shape": "rect",
+  "size_mm": 12.5,
+  "variant": "maxL",
+  "turns_per_layer": 11,
+  "w_mm": 0.2,
+  "s_mm": 0.2,
+  "origin": "12.5 mm Pareto pick (max L)"
+ },
+ {
+  "shape": "rect",
+  "size_mm": 12.5,
+  "variant": "lowDCR",
+  "turns_per_layer": 4,
+  "w_mm": 0.782,
+  "s_mm": 0.2,
+  "origin": "12.5 mm Pareto pick (DCR closest to 10 % of maxL DCR)"
+ },
+ {
+  "shape": "circle",
+  "size_mm": 12.5,
+  "variant": "maxL",
+  "turns_per_layer": 10,
+  "w_mm": 0.2,
+  "s_mm": 0.24,
+  "origin": "12.5 mm Pareto pick (max L)"
+ },
+ {
+  "shape": "circle",
+  "size_mm": 12.5,
+  "variant": "lowDCR",
+  "turns_per_layer": 4,
+  "w_mm": 0.87,
+  "s_mm": 0.24,
+  "origin": "12.5 mm Pareto pick (DCR closest to 10 % of maxL DCR)"
+ },
+ {
+  "shape": "rect",
+  "size_mm": 25.0,
+  "variant": "maxL",
+  "turns_per_layer": 27,
+  "w_mm": 0.2,
+  "s_mm": 0.2,
+  "origin": "large-coil Pareto pick (max L)"
+ },
+ {
+  "shape": "rect",
+  "size_mm": 25.0,
+  "variant": "lowDCR",
+  "turns_per_layer": 9,
+  "w_mm": 0.76,
+  "s_mm": 0.2,
+  "origin": "large-coil Pareto pick (DCR closest to 10 % of maxL DCR)"
+ },
+ {
+  "shape": "circle",
+  "size_mm": 25.0,
+  "variant": "maxL",
+  "turns_per_layer": 24,
+  "w_mm": 0.2,
+  "s_mm": 0.24,
+  "origin": "large-coil Pareto pick (max L)"
+ },
+ {
+  "shape": "circle",
+  "size_mm": 25.0,
+  "variant": "lowDCR",
+  "turns_per_layer": 10,
+  "w_mm": 0.851,
+  "s_mm": 0.24,
+  "origin": "large-coil Pareto pick (DCR closest to 10 % of maxL DCR)"
+ },
+ {
+  "shape": "rect",
+  "size_mm": 50.0,
+  "variant": "maxL",
+  "turns_per_layer": 58,
+  "w_mm": 0.2,
+  "s_mm": 0.2,
+  "origin": "generated with the same Pareto rule (max L)"
+ },
+ {
+  "shape": "rect",
+  "size_mm": 50.0,
+  "variant": "lowDCR",
+  "turns_per_layer": 19,
+  "w_mm": 0.775,
+  "s_mm": 0.2,
+  "origin": "generated with the same Pareto rule (DCR closest to 10 % of maxL DCR)"
+ },
+ {
+  "shape": "circle",
+  "size_mm": 50.0,
+  "variant": "maxL",
+  "turns_per_layer": 53,
+  "w_mm": 0.2,
+  "s_mm": 0.24,
+  "origin": "generated with the same Pareto rule (max L)"
+ },
+ {
+  "shape": "circle",
+  "size_mm": 50.0,
+  "variant": "lowDCR",
+  "turns_per_layer": 19,
+  "w_mm": 0.81,
+  "s_mm": 0.24,
+  "origin": "generated with the same Pareto rule (DCR closest to 10 % of maxL DCR)"
+ },
+ {
+  "shape": "rect",
+  "size_mm": 100.0,
+  "variant": "maxL",
+  "turns_per_layer": 118,
+  "w_mm": 0.2,
+  "s_mm": 0.2,
+  "origin": "large-coil Pareto pick (max L)"
+ },
+ {
+  "shape": "rect",
+  "size_mm": 100.0,
+  "variant": "lowDCR",
+  "turns_per_layer": 46,
+  "w_mm": 0.802,
+  "s_mm": 0.2,
+  "origin": "large-coil Pareto pick (DCR closest to 10 % of maxL DCR)"
+ },
+ {
+  "shape": "circle",
+  "size_mm": 100.0,
+  "variant": "maxL",
+  "turns_per_layer": 106,
+  "w_mm": 0.2,
+  "s_mm": 0.24,
+  "origin": "large-coil Pareto pick (max L)"
+ },
+ {
+  "shape": "circle",
+  "size_mm": 100.0,
+  "variant": "lowDCR",
+  "turns_per_layer": 41,
+  "w_mm": 0.827,
+  "s_mm": 0.24,
+  "origin": "large-coil Pareto pick (DCR closest to 10 % of maxL DCR)"
+ }
+]

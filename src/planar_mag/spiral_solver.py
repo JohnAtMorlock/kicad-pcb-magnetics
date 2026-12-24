@@ -74,7 +74,7 @@ def _fast_spiral_est(base: geometry.IndSpec, fw: float, fh: float, turns: int, w
     perim_factor = math.pi if shape == "circle" else 4.0
     r_mean = 0.25 * (d_out + d_in)
     length_m = n_s * turns * perim_factor * r_mean
-    rho = 1.724e-8 * (1.0 + 0.00393 * (100.0 - 20.0))
+    rho = 1.7241e-8 * (1.0 + 0.00393 * (100.0 - 20.0))
     rdc_mohm = rho * length_m / max(1e-12, (w * 1e-3) * (base.cu_um * 1e-6)) * 1e3
     return L_est, rdc_mohm
 

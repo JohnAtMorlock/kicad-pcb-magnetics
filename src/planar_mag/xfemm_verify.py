@@ -94,7 +94,7 @@ def _parse_femm_complex(token: str) -> complex:
 
 def _sigma_cu_MS_m(T_cu: float) -> float:
     """Copper conductivity in MS/m at temperature T_cu (deg C)."""
-    rho = 1.724e-8 * (1.0 + 0.00393 * (T_cu - 20.0))
+    rho = 1.7241e-8 * (1.0 + 0.00393 * (T_cu - 20.0))
     return (1.0 / rho) * 1e-6
 
 

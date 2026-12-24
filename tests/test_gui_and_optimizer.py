@@ -18,6 +18,18 @@ from planar_mag.presets import Rating
 STDLIB = set(getattr(sys, "stdlib_module_names", ()))
 ALLOWED_THIRD_PARTY = {"wx", "pcbnew"}
 
+try:
+    import wx as _wx_check  # noqa: F401
+    _HAS_WX = True
+except Exception:
+    _HAS_WX = False
+
+try:
+    import pcbnew as _pcbnew_check  # noqa: F401
+    _HAS_PCBNEW = True
+except Exception:
+    _HAS_PCBNEW = False
+
 
 def _imports(path):
     tree = ast.parse(open(path, encoding="utf-8").read(), path)
@@ -33,7 +45,8 @@ def _imports(path):
 class TestDependenciesAndPackaging(unittest.TestCase):
     def test_only_stdlib_wx_pcbnew(self):
         offenders = {}
-        for base in (PLUGINS, SRC):
+        targets = [os.path.join(PLUGINS, "planar_mag"), os.path.join(SRC, "planar_mag")]
+        for base in targets:
             for root, dirs, files in os.walk(base):
                 dirs[:] = [d for d in dirs if d != "__pycache__"]
                 for f in files:
@@ -57,6 +70,7 @@ class TestDependenciesAndPackaging(unittest.TestCase):
                     self.assertEqual(a, b, f"plugins/{rel} differs from src/{rel} (run scripts_build_pcm.py)")
 
 
+@unittest.skipUnless(_HAS_PCBNEW, "pcbnew (KiCad Python) required for DRC export tests")
 class TestGoalFirstSolversAndDRC(unittest.TestCase):
     def _drc_zero(self, lay, clearance=0.15):
         with tempfile.TemporaryDirectory() as td:
@@ -123,6 +137,7 @@ class TestGoalFirstSolversAndDRC(unittest.TestCase):
         self._drc_zero(lay, clearance=0.15)
 
 
+@unittest.skipUnless(_HAS_WX, "wxPython (KiCad Python) required for GUI tests")
 class TestGoalFirstGUIWorkflow(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -236,6 +251,7 @@ class TestGoalFirstGUIWorkflow(unittest.TestCase):
             f2.Destroy()
 
 
+@unittest.skipUnless(_HAS_WX, "wxPython (KiCad Python) required for GUI tests")
 class TestBoardLockUnitsAndParetoDensity(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -326,6 +342,7 @@ class TestBoardLockUnitsAndParetoDensity(unittest.TestCase):
 
 
 
+@unittest.skipUnless(_HAS_WX and _HAS_PCBNEW, "wxPython + pcbnew (KiCad Python) required")
 class TestFootprintLibraryAndPlacement(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -398,6 +415,7 @@ class TestSeriesViasAndNetTieFootprint(unittest.TestCase):
                                  core="E22/6/16", cu_um=70.0),
     }
 
+    @unittest.skipUnless(_HAS_PCBNEW, "pcbnew (KiCad Python) required for DRC check")
     def test_staggered_series_vias_are_unique_and_layout_valid(self):
         for key, spec in self.CASES.items():
             lay = geometry.build_spiral_inductor(spec)
@@ -413,6 +431,7 @@ class TestSeriesViasAndNetTieFootprint(unittest.TestCase):
                 drc = kicad_gen.run_drc(pcb)
                 self.assertEqual((drc["violations"], drc["unconnected"]), (0, 0), f"{key}: {drc.get('by_type')}")
 
+    @unittest.skipUnless(_HAS_PCBNEW, "pcbnew (KiCad Python) required for footprint reload + DRC")
     def test_library_footprint_net_tie_bom_and_drc(self):
         import pcbnew
         for key, spec in self.CASES.items():

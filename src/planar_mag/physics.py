@@ -19,7 +19,7 @@ from dataclasses import dataclass, field
 
 MU0 = 4e-7 * math.pi
 EPS0 = 8.8541878128e-12
-RHO_CU_20 = 1.724e-8       # ohm m, annealed copper (IACS)
+RHO_CU_20 = 1.7241e-8       # ohm m, annealed copper (IACS)
 ALPHA_CU = 0.00393         # 1/K
 
 

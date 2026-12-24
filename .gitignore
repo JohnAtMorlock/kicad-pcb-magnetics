@@ -9,3 +9,5 @@ dist_pcm/
 *-backups/
 *.lck
 *.log
+benchmarks/jlcpcb_8l_fasthenry/fh_runs/
+fh_runs/
