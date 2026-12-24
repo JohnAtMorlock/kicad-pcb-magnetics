@@ -227,6 +227,21 @@ def compute_spiral_capacitance(spiral: PlanarSpiralInductor, l_h: float) -> Tupl
         # Each layer spans V/N_L; adjacent opposing layers have dV from 0 to 2V/N_L => <dV^2> = (4/3)*(V/N_L)^2.
         c_ll = (4.0 / (3.0 * (n_layers ** 2))) * c_pairs_sum
 
-    c_eff = c_tt + c_ll
+    c_gnd = 0.0
+    if spiral.ground_plane_distance_m is not None and spiral.ground_plane_distance_m > 0.0:
+        area_cu = len_layer * w
+        perim_cu = 2.0 * (len_layer + w)
+        c_ov_gnd = _fringing_plate_cap(
+            area_m2=area_cu,
+            sep_m=spiral.ground_plane_distance_m,
+            er=spiral.ground_plane_er,
+            perimeter_m=perim_cu,
+        )
+        # Distributed linear voltage profile V(x) = V*x over the spiral footprint -> <V^2>/V^2 = 1/3.
+        # For series multi-layer stacks, the bottom layer spans V / n_layers.
+        layer_scale = float(n_layers) if (n_layers >= 2 and spiral.layers_in_series) else 1.0
+        c_gnd = c_ov_gnd / (3.0 * layer_scale)
+
+    c_eff = c_tt + c_ll + c_gnd
     srf = 1.0 / (2.0 * math.pi * math.sqrt(max(l_h * c_eff, 1e-24))) if (l_h > 0 and c_eff > 0) else 0.0
     return c_eff, srf

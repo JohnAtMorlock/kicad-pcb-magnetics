@@ -59,11 +59,41 @@ def compute_leakage_inductance(xfmr: InterleavedPlanarTransformer) -> float:
     return l_lk_cell / xfmr.matrix_cells
 
 
+def compute_spiral_image_mutual_inductance(spiral: PlanarSpiralInductor) -> float:
+    """Compute coaxial image-coil mutual inductance M_img [H] for a spiral over a ground plane.
+
+    Returns 0.0 when spiral.ground_plane_distance_m is None or non-positive.
+    """
+    h_plane = spiral.ground_plane_distance_m
+    if h_plane is None or h_plane <= 0.0:
+        return 0.0
+    from .mutual_inductance import coil_pair_mutual_inductance
+
+    dz_mm = -2.0 * h_plane * 1e3
+    return float(coil_pair_mutual_inductance(spiral, (0.0, 0.0, 0.0), spiral, (0.0, 0.0, dz_mm)))
+
+
 def compute_spiral_inductance_wheeler(spiral: PlanarSpiralInductor) -> float:
-    """Modified Wheeler formula (Mohan et al., IEEE JSSC 1999) for planar spiral inductance [H]."""
+    """Modified Wheeler formula (Mohan et al., IEEE JSSC 1999) for planar spiral inductance [H].
+
+    For non-square rectangular spirals (outer_diameter_m != effective_outer_height_m), uses the
+    generalized power-mean effective outer diameter (p = -0.162; Papadopoulos & Antonopoulos,
+    arXiv:2507.16982) so square spirals are unchanged while rectangular aspect ratios stay <1.5% MAE.
+    When spiral.ground_plane_distance_m is set, subtracts the coaxial image mutual inductance.
+    """
     n = spiral.turns_per_layer
-    d_avg = spiral.avg_diameter_m
-    rho = spiral.fill_ratio
+    d_x = spiral.outer_diameter_m
+    d_y = spiral.effective_outer_height_m
+    if spiral.shape == "rectangular" and abs(d_x - d_y) > 1e-12:
+        p_norm = -0.162
+        d_out_eff = (0.5 * (d_x ** p_norm + d_y ** p_norm)) ** (1.0 / p_norm)
+        winding_span = 2.0 * (n * spiral.trace_width_m + (n - 1) * spiral.trace_spacing_m)
+        d_in_eff = max(d_out_eff - winding_span, 1e-9)
+        d_avg = 0.5 * (d_out_eff + d_in_eff)
+        rho = (d_out_eff - d_in_eff) / (d_out_eff + d_in_eff)
+    else:
+        d_avg = spiral.avg_diameter_m
+        rho = spiral.fill_ratio
     if spiral.shape == "circular":
         # Mohan et al. (IEEE JSSC 1999) Current Sheet expression for circular planar spirals
         c1, c2, c3, c4 = 1.00, 2.46, 0.00, 0.20
@@ -78,19 +108,24 @@ def compute_spiral_inductance_wheeler(spiral: PlanarSpiralInductor) -> float:
 
     n_layers = spiral.stackup.num_layers
     if n_layers == 1:
-        return l_single
+        l_free = l_single
+    else:
+        zs = spiral.stackup.layer_z_centers_m()
+        l_total = 0.0
+        for i in range(n_layers):
+            for j in range(n_layers):
+                if i == j:
+                    l_total += l_single
+                else:
+                    sep = abs(zs[i] - zs[j])
+                    k_ij = math.exp(-3.2 * sep / max(d_avg, 1e-4))
+                    l_total += k_ij * l_single
+        l_free = l_total if spiral.layers_in_series else (l_total / (n_layers ** 2))
 
-    zs = spiral.stackup.layer_z_centers_m()
-    l_total = 0.0
-    for i in range(n_layers):
-        for j in range(n_layers):
-            if i == j:
-                l_total += l_single
-            else:
-                sep = abs(zs[i] - zs[j])
-                k_ij = math.exp(-3.2 * sep / max(d_avg, 1e-4))
-                l_total += k_ij * l_single
-    return l_total if spiral.layers_in_series else (l_total / (n_layers ** 2))
+    if spiral.ground_plane_distance_m is not None and spiral.ground_plane_distance_m > 0.0:
+        m_img = compute_spiral_image_mutual_inductance(spiral)
+        return max(l_free - m_img, 0.0)
+    return l_free
 
 
 def _segment_self_inductance(length_m: float, w_m: float, t_m: float) -> float:
@@ -197,5 +232,9 @@ def compute_spiral_inductance_greenhouse(spiral: PlanarSpiralInductor) -> Tuple[
     if spiral.core and not spiral.core.is_air and spiral.material and not spiral.material.is_air:
         mu_eff = spiral.material.mu_i / (1.0 + spiral.material.mu_i * (spiral.gap_m / max(spiral.core.le_m, 1e-4)))
         l_total *= max(1.0, 0.5 * (1.0 + mu_eff))
+
+    if spiral.ground_plane_distance_m is not None and spiral.ground_plane_distance_m > 0.0:
+        m_img = compute_spiral_image_mutual_inductance(spiral)
+        l_total = max(l_total - m_img, 0.0)
 
     return l_total, k01

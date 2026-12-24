@@ -314,6 +314,10 @@ class PlanarSpiralInductor:
     gap_m: float = 0.0
     temp_c: float = 25.0
     outer_height_m: Optional[float] = None   # Optional Y-axis outer span for non-square rectangular coils
+    ground_plane_distance_m: Optional[float] = None  # Optional distance to underlying reference/ground plane [m]
+    ground_plane_er: float = 4.4                     # Dielectric relative permittivity to ground plane
+    ground_plane_thickness_m: float = 35.0e-6        # Ground plane copper thickness [m] (default 1 oz)
+    ground_plane_sigma: float = 5.8e7                # Ground plane conductivity [S/m] (IEC 60028 100% IACS)
 
     def __post_init__(self) -> None:
         if self.core is None:
@@ -330,6 +334,16 @@ class PlanarSpiralInductor:
             raise ValueError("trace_width_m must be positive and finite")
         if not (math.isfinite(self.trace_spacing_m) and self.trace_spacing_m >= 0):
             raise ValueError("trace_spacing_m must be non-negative and finite")
+        if self.ground_plane_distance_m is not None and not (
+            math.isfinite(self.ground_plane_distance_m) and self.ground_plane_distance_m > 0
+        ):
+            raise ValueError("ground_plane_distance_m must be positive and finite when specified")
+        if not (math.isfinite(self.ground_plane_er) and self.ground_plane_er > 0):
+            raise ValueError("ground_plane_er must be positive and finite")
+        if not (math.isfinite(self.ground_plane_thickness_m) and self.ground_plane_thickness_m > 0):
+            raise ValueError("ground_plane_thickness_m must be positive and finite")
+        if not (math.isfinite(self.ground_plane_sigma) and self.ground_plane_sigma > 0):
+            raise ValueError("ground_plane_sigma must be positive and finite")
         if self.inner_diameter_m <= 0:
             raise ValueError(
                 f"Spiral geometry does not fit: d_out={self.outer_diameter_m*1e3:.2f}x{self.effective_outer_height_m*1e3:.2f} mm, "

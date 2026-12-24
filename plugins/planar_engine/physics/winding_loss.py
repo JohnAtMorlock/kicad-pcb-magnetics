@@ -603,11 +603,13 @@ def compute_spiral_ac_resistance(
             d_term_h = (math.sinh(d_h) - math.sin(d_h)) / max(math.cosh(d_h) + math.cos(d_h), 1e-30)
 
         # Lateral (coplanar) & stacked-layer B_perp proximity across trace width w_eff:
-        # Transitions from O(f^2) (xi^4) at low frequency to sub-linear O(xi^0.55) at VHF (10-50 MHz)
-        xi_perp = math.sqrt(max(w_eff * t_cu, 1e-15)) / max(delta, 1e-9)
-        k_perp = (xi_perp ** 4) / (10.0 + 1.6 * (xi_perp ** 3.45))
+        # Width-weighted normal-field skin parameter (w/delta)^0.75 * (t/delta)^0.25 captures
+        # lateral edge crowding in wide thin strips (w/delta > 30) and multi-layer VHF coils (2-10 MHz),
+        # while preserving exact O(f^2) -> 0 DC limit and monotonic VHF growth.
+        xi_perp = (max(d_w, 0.0) ** 0.75) * (max(d_h, 0.0) ** 0.25)
+        k_perp = (xi_perp ** 4) / (10.0 + 2.20 * (xi_perp ** 3.22))
 
-        prox_lat = 0.30 * (eta_lat ** 2) * k_perp + 0.06 * (eta_lat ** 2) * min(d_w / 6.0, 1.2) * d_h * d_term_h
+        prox_lat = 0.16 * (eta_lat ** 2) * k_perp + 0.06 * (eta_lat ** 2) * min(d_w / 6.0, 1.2) * d_h * d_term_h
 
         # Multi-layer z-coupled proximity (both B_parallel across t_cu and B_perp across w_eff)
         prox_layer = 0.0
@@ -620,8 +622,8 @@ def compute_spiral_ac_resistance(
             # Stacked solenoid B_perp grows ~ z_coupling_sum^0.72 across 2..20 layers
             n_eff_perp = z_coupling_sum ** 0.72
             prox_layer = (
-                0.18 * z_coupling_sum * d_h * d_term_h
-                + 0.36 * eta_lat * n_eff_perp * k_perp
+                0.36 * z_coupling_sum * d_h * d_term_h
+                + 0.21 * eta_lat * n_eff_perp * k_perp
             )
 
         fr_li = max(1.0, fr_skin + prox_lat + prox_layer)
@@ -647,7 +649,79 @@ def compute_spiral_ac_resistance(
         r_dc = (1.0 / inv_dc if inv_dc > 0 else 0.0) + r_via_dc
         r_ac = (1.0 / inv_ac if inv_ac > 0 else 0.0) + r_via_ac
 
+    if spiral.ground_plane_distance_m is not None and spiral.ground_plane_distance_m > 0.0 and freq_hz > 0.0:
+        r_ac += _spiral_ground_plane_eddy_resistance(spiral, freq_hz, len_layer, r_dc_layers[-1])
+
     return r_dc, r_ac, r_ac / max(r_dc, 1e-12)
+
+
+def _spiral_ground_plane_eddy_resistance(
+    spiral: PlanarSpiralInductor,
+    freq_hz: float,
+    len_layer: float,
+    r_dc_bottom_layer: float,
+) -> float:
+    """Analytical image-plane eddy-current sheet loss plus bottom-face current crowding [Ohm].
+
+    Combines:
+    1. Induced return-current sheet loss in the finite-thickness ground plane (exact 1D surface
+       resistance R_s(t_pl / delta_pl) gated by the plane magnetic-diffusion factor alpha_eddy(f)).
+    2. Image-field single-sided current crowding on the spiral layer facing the ground plane
+       (transition from symmetric double-sided skin conduction to single-sided conduction).
+    Vanishes identically as freq_hz -> 0 (exact DC limit) and increases monotonically with freq_hz.
+    """
+    h = spiral.ground_plane_distance_m
+    if h is None or h <= 0.0 or freq_hz <= 0.0:
+        return 0.0
+
+    from .inductance import compute_spiral_image_mutual_inductance, compute_spiral_inductance_greenhouse
+
+    l_eff, _ = compute_spiral_inductance_greenhouse(spiral)
+    m_img = compute_spiral_image_mutual_inductance(spiral)
+    l_free = l_eff + m_img
+    if l_free <= 1e-18 or m_img <= 0.0:
+        return 0.0
+    k_img = min(max(m_img / l_free, 0.0), 1.0)
+
+    sigma_pl = spiral.ground_plane_sigma
+    t_pl = spiral.ground_plane_thickness_m
+    delta_pl = 1.0 / math.sqrt(math.pi * freq_hz * MU_0 * sigma_pl)
+    x_pl = t_pl / max(delta_pl, 1e-12)
+    if x_pl < 1e-3:
+        rs_pl = 1.0 / (sigma_pl * t_pl)
+    elif x_pl > 20.0:
+        rs_pl = 1.0 / (sigma_pl * delta_pl)
+    else:
+        rs_pl = (1.0 / (sigma_pl * delta_pl)) * (
+            (math.sinh(2.0 * x_pl) + math.sin(2.0 * x_pl))
+            / max(math.cosh(2.0 * x_pl) - math.cos(2.0 * x_pl), 1e-30)
+        )
+
+    # Plane magnetic diffusion cutoff: eddy currents vanish at DC and saturate for omega >> omega_c
+    omega = 2.0 * math.pi * freq_hz
+    omega_c = 2.0 / max(MU_0 * sigma_pl * t_pl * h, 1e-24)
+    u = omega / omega_c
+    alpha_eddy = (u * u) / (1.0 + u * u)
+
+    # Effective image strip width per turn: merges to pitch_m when adjacent turns overlap (p < w + 2h)
+    w_img_eff = min(spiral.pitch_m, spiral.trace_width_m + 2.0 * h)
+    r_plane_sheet = alpha_eddy * (k_img ** 2) * rs_pl * (len_layer / max(w_img_eff, 1e-9))
+
+    # Image-field single-sided crowding on the bottom spiral layer facing the ground plane
+    t_bot = spiral.stackup.layer_thickness_m(spiral.stackup.num_layers - 1)
+    delta_cu = skin_depth(freq_hz, spiral.temp_c)
+    d_h = t_bot / max(delta_cu, 1e-12)
+    if d_h < 1e-3:
+        delta_fr_crowd = 0.0
+    elif d_h > 20.0:
+        delta_fr_crowd = 0.5 * d_h
+    else:
+        f_1side = d_h * (math.sinh(2.0 * d_h) + math.sin(2.0 * d_h)) / max(math.cosh(2.0 * d_h) - math.cos(2.0 * d_h), 1e-30)
+        f_2side = 0.5 * d_h * (math.sinh(d_h) + math.sin(d_h)) / max(math.cosh(d_h) - math.cos(d_h), 1e-30)
+        delta_fr_crowd = max(f_1side - f_2side, 0.0)
+    r_image_crowd = alpha_eddy * (k_img ** 2) * r_dc_bottom_layer * delta_fr_crowd
+
+    return r_plane_sheet + r_image_crowd
 
 
 # ---------------------------------------------------------------------------
